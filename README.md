@@ -1,92 +1,93 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
-
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
-
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
-
+# 👨‍💻 Customer Behavior Data Analysis Project
 
 ## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+This project is an end-to-end data analytics project that I completed to strengthen my skills in **Python, SQL, Power BI, and Excel**. The objective was to analyze customer shopping behavior, extract meaningful insights, and create an interactive dashboard that supports data-driven decision-making.
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+Through this project, I gained hands-on experience with the complete analytics workflow, from data cleaning to visualization and reporting.
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+## 🎯 Project Objectives
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+* Clean and prepare raw customer data using Python.
+* Perform exploratory data analysis (EDA) to identify trends and patterns.
+* Load the cleaned data into a SQL database.
+* Write SQL queries to answer business-related questions.
+* Build an interactive Power BI dashboard.
+* Summarize insights and provide business recommendations.
 
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
+## 🛠️ Tools & Technologies
 
-## 🛠️ How to Use This Project
+* **Python** (Pandas, NumPy, Matplotlib, Seaborn)
+* **SQL** (MySQL/PostgreSQL)
+* **Power BI**
+* **Excel**
+* **Jupyter Notebook**
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+## 📂 Project Workflow
 
-    This file contains:
+### 1. Data Preparation (Python)
 
-      - Data Import
+* Imported the customer dataset into Jupyter Notebook.
+* Explored the dataset to understand its structure.
+* Cleaned missing values and removed duplicate records.
+* Performed data transformation and feature preparation.
+* Conducted exploratory data analysis to identify customer behavior patterns.
 
-      - Data exploration
+### 2. SQL Analysis
 
-      - Data cleaning
+* Loaded the cleaned dataset into a SQL database.
+* Wrote SQL queries to analyze:
 
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+  * Customer demographics
+  * Purchase behavior
+  * Product preferences
+  * Spending patterns
+  * Customer segments
+* Generated insights to answer business questions.
 
-      - Create a database in SQL
+### 3. Power BI Dashboard
 
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
+Created an interactive dashboard that includes:
 
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
+* Sales Overview
+* Customer Demographics
+* Product Category Analysis
+* Spending Trends
+* Regional Performance
+* Key Performance Indicators (KPIs)
+* Interactive filters and slicers
 
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
+### 4. Insights & Recommendations
 
+Based on the analysis, I identified important customer trends and suggested recommendations that could help improve customer engagement and business performance.
 
-## 📜 License
+## 📚 What I Learned
 
-MIT — feel free to fork, star, and use in your portfolio.
+This project helped me improve my understanding of:
 
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
+* Data cleaning and preprocessing
+* Exploratory Data Analysis (EDA)
+* SQL querying and data extraction
+* Data visualization using Power BI
+* Dashboard design and storytelling
+* Presenting business insights effectively
 
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
+## 📁 Project Files
 
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
+* Customer_Shopping_Behavior_Analysis.ipynb
+* customer_behavior_sql_queries.sql
+* customer_behavior_dashboard.pbix
+* Dataset
+* Project Report
+* Presentation
 
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
+## 🚀 Future Improvements
 
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
+* Build predictive models using machine learning.
+* Connect Power BI directly to a live SQL database.
+* Automate data updates using Power Query.
+* Deploy the dashboard online for public access.
 
+## 📌 Conclusion
 
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+This project allowed me to apply the concepts I learned in data analytics to a real-world dataset. It strengthened my practical skills in Python, SQL, Power BI, and Excel, while improving my ability to transform raw data into meaningful business insights. It is one of my portfolio projects as I continue building experience in data analytics.
